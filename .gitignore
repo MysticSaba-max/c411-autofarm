@@ -1,0 +1,16 @@
+# secrets et état local
+.cookie
+used.json
+
+# node
+node_modules/
+npm-debug.log*
+
+# éditeurs / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# sorties de test
+*.log

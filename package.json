@@ -1,0 +1,27 @@
+{
+  "name": "c411-autofarm",
+  "version": "1.0.0",
+  "description": "Remontée de ratio c411.org à débit crédible — un peer par torrent, profils réglables",
+  "type": "module",
+  "bin": {
+    "c411-autofarm": "./farm.mjs"
+  },
+  "main": "farm.mjs",
+  "scripts": {
+    "start": "node farm.mjs",
+    "dry": "node farm.mjs --dry-run",
+    "prudent": "node farm.mjs --mbit 100 --torrents 20 --seconds 180",
+    "seedbox": "node farm.mjs --mbit 1000 --torrents 40 --seconds 120"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "c411",
+    "ratio",
+    "tracker",
+    "bittorrent"
+  ],
+  "license": "MIT",
+  "private": true
+}
