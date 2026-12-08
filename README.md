@@ -25,7 +25,6 @@ C'est ce débit total qui se voit de l'extérieur. Tout l'intérêt est de le ga
 - [Options](#options)
 - [Comment ça marche](#comment-ça-marche)
 - [Risques](#risques)
-- [Voir aussi](#voir-aussi)
 - [Avertissement](#avertissement)
 
 ---
@@ -153,12 +152,6 @@ tranquille, et n'enchaîne pas les passages en rafale.
 
 Si tu préfères la voie légitime : c411 a une monnaie, les **Zen**, qui achètent du crédit de
 téléchargement. Le guide officiel est sur `https://c411.org/guide/tokens`.
-
----
-
-## Voir aussi
-
-Flux RSS des liens de Loadix : [loadix.fun/rss/liens.xml](https://loadix.fun/rss/liens.xml).
 
 ---
 
