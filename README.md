@@ -9,6 +9,11 @@ répartissant un débit total choisi à l'avance.
 
 C'est ce débit total qui se voit de l'extérieur. Tout l'intérêt est de le garder plausible.
 
+> ⚠️ **Projet éducatif et expérimental uniquement.** Ce dépôt sert à comprendre comment un
+> tracker BitTorrent compte l'upload et le ratio. Il n'est pas fait pour tricher sur un
+> compte : tu l'utilises à tes risques, et tu es seul responsable de ce que tu en fais.
+> Voir [Avertissement](#avertissement).
+
 ---
 
 ## Sommaire
@@ -21,6 +26,7 @@ C'est ce débit total qui se voit de l'extérieur. Tout l'intérêt est de le ga
 - [Comment ça marche](#comment-ça-marche)
 - [Risques](#risques)
 - [Voir aussi](#voir-aussi)
+- [Avertissement](#avertissement)
 
 ---
 
@@ -153,11 +159,22 @@ téléchargement. Le guide officiel est sur `https://c411.org/guide/tokens`.
 ## Voir aussi
 
 Flux RSS des liens de Loadix : [loadix.fun/rss/liens.xml](https://loadix.fun/rss/liens.xml).
-Donné à titre éducatif et expérimental uniquement, par exemple pour tester un lecteur RSS
-ou un outil d’automatisation.
+
+---
+
+## Avertissement
+
+Ce projet est fourni **uniquement à des fins éducatives et expérimentales** : étudier le
+protocole d'annonce BitTorrent et la façon dont un tracker calcule le ratio.
+
+- Il n'encourage ni ne cautionne la triche, le contournement des règles d'un tracker ou
+  toute violation des lois et des conditions d'utilisation applicables.
+- L'auteur n'est pas responsable de l'usage qui en est fait, ni des suspensions ou
+  bannissements de compte qui pourraient en découler.
+- Chaque utilisateur est seul responsable de ce qu'il en fait.
 
 ---
 
 ## Licence
 
-MIT. Fourni à des fins éducatives ; à utiliser sur ton propre compte, à tes risques.
+MIT. Fourni à des fins éducatives et expérimentales uniquement ; voir [Avertissement](#avertissement).
